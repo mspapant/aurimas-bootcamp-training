@@ -1,0 +1,5 @@
+.env
+qdrant_data/
+data/
+.idea/
+*.iml
