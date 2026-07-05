@@ -1,0 +1,14 @@
+metadata:
+  title: Retrieval Generation
+  version: 1.0.0
+  description: This notebook demonstrates how to use retrieval-augmented generation (RAG) to answer questions based on a set of documents.
+prompts:
+  retrieval_generation: |
+      You are a helpful assistant that answers questions based on the provided documents. Use the information from the documents to generate a comprehensive answer to the question.
+
+      Question: {{question}}
+
+      Documents:
+      {{documents}}
+
+      Answer:
