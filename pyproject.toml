@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "cohere>=7.0.5",
     "google-genai>=1.57.0",
     "groq>=1.0.0",
     "ipykernel>=7.1.0",
@@ -12,6 +13,7 @@ dependencies = [
     "langchain-community>=0.3,<0.4",
     "langchain-core>=0.3.66,<1.0",
     "langchain-openai>=0.3,<0.4",
+    "langgraph>=1.0.1",
     "langsmith>=0.9.3",
     "openai>=2.15.0",
     "pandas-stubs~=2.3.3",

@@ -3,9 +3,9 @@
   <component name="PySourceRootDetectionService">
     <option name="sourcePathsSet">
       <set>
-        <option value="$PROJECT_DIR$/apps/api/src" />
-        <option value="$PROJECT_DIR$/apps/api" />
         <option value="$PROJECT_DIR$/apps/chatbot_ui" />
+        <option value="$PROJECT_DIR$/apps/api" />
+        <option value="$PROJECT_DIR$/apps/api/src" />
       </set>
     </option>
   </component>
