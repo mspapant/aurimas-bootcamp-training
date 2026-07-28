@@ -3,3 +3,5 @@ qdrant_data/
 data/
 .idea/
 *.iml
+__pycache__/
+*.py[cod]
