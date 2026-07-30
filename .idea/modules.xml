@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/mine.iml" filepath="$PROJECT_DIR$/.idea/mine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/ai-engineering-bootcamp-prerequisites.iml" filepath="$PROJECT_DIR$/.idea/ai-engineering-bootcamp-prerequisites.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/api.iml" filepath="$PROJECT_DIR$/.idea/api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/chatbot-ui.iml" filepath="$PROJECT_DIR$/.idea/chatbot-ui.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/items-mcp-server.iml" filepath="$PROJECT_DIR$/.idea/items-mcp-server.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/reviews-mcp-server.iml" filepath="$PROJECT_DIR$/.idea/reviews-mcp-server.iml" />
     </modules>
   </component>
 </project>
