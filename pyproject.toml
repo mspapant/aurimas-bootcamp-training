@@ -24,14 +24,18 @@ dependencies = [
 ]
 
 [tool.uv.workspace]
-members = ["apps/api", "apps/chatbot_ui"]
+members = ["apps/api", "apps/chatbot_ui", "apps/items_mcp_server", "apps/reviews_mcp_server"]
 
 [dependency-groups]
 dev = [
     "cohere>=7.0.5",
+    "fastmcp>=3.4.4",
     "instructor>=1.15.4",
+    "langchain-mcp-adapters>=0.1.14,<0.2.0",
+    "langgraph-checkpoint-postgres>=3.0.5",
     "matplotlib>=3.11.0",
     "qdrant-client>=1.18.0",
     "ragas>=0.4.3",
     "setuptools>=82.0.1",
+    "tavily-python>=0.7.26",
 ]
